@@ -1,0 +1,8 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 26" width="29" height="26">
+	<style>
+		.s0 { fill: #000000 } 
+		.s1 { opacity: .6;fill: #ffffff } 
+	</style>
+	<path class="s0" d="m0.87 20.3l8.99-12.18 4.06 5.8 5.51-9.86 8.99 16.24-8.99-6.09-3.19 3.77-2.9-4.06-3.77 4.64-2.61-3.48z"/>
+	<path class="s1" d="m9.86 8.12l4.06 5.8 5.51-9.86 2.9 5.51-3.19-2.61-5.22 8.12z"/>
+</svg>
